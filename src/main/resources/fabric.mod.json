@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "d20mod",
+  "version": "${version}",
+  "name": "D20 Mod",
+  "description": "A D20 roll for the player's actions",
+  "icon": "assets/d20mod/icon.png",
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.d20.D20Mod"],
+    "client": ["com.example.d20.client.D20Client"] },
+  "mixins": ["d20mod.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

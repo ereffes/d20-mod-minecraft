@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.example.d20.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["FoodEatenMixin", "VillagerTradeMixin", "CraftMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
